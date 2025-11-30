@@ -20,6 +20,7 @@ parts/
 sdist/
 var/
 wheels/
+node_modules/
 share/python-wheels/
 *.egg-info/
 .installed.cfg
@@ -143,6 +144,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+ai_code_env/
 
 # Spyder project settings
 .spyderproject
